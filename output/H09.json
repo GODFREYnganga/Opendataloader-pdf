@@ -1,0 +1,820 @@
+{
+  "file name" : "H09.pdf",
+  "number of pages" : 1,
+  "author" : null,
+  "title" : null,
+  "creation date" : "D:20230420152044",
+  "modification date" : null,
+  "kids" : [ {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 69,
+    "page number" : 1,
+    "bounding box" : [ 61.667, 773.707, 117.667, 788.373 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "ALCARE"
+  }, {
+    "type" : "heading",
+    "pdfua_tag" : "H1",
+    "id" : 65,
+    "level" : "Doctitle",
+    "page number" : 1,
+    "bounding box" : [ 126.333, 799.707, 357.0, 813.04 ],
+    "heading level" : 1,
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "ALCARE PHARMACEUTICALS PTE LTD"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 68,
+    "page number" : 1,
+    "bounding box" : [ 126.0, 787.373, 243.333, 798.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "12A, JALAN AMPAS , #03-03"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 70,
+    "page number" : 1,
+    "bounding box" : [ 126.0, 776.707, 326.667, 787.707 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "BALESTIER WAREHOUSE SINGAPORE 329516"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 71,
+    "page number" : 1,
+    "bounding box" : [ 125.667, 764.04, 352.333, 777.373 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Tel: 62508689 Fax: 62555872 Email: email@example.com"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 72,
+    "page number" : 1,
+    "bounding box" : [ 125.667, 754.04, 372.333, 766.373 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Business Reg. No. 198305364N GST Reg. No.M2-0065772-1"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 66,
+    "page number" : 1,
+    "bounding box" : [ 434.667, 786.373, 533.0, 813.707 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "TAX INVOICE DELIVERY NOTE"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 73,
+    "page number" : 1,
+    "bounding box" : [ 460.667, 754.04, 538.0, 770.707 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "IN-340504"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 74,
+    "page number" : 1,
+    "bounding box" : [ 62.667, 724.04, 94.0, 734.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Bill To:"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 77,
+    "page number" : 1,
+    "bounding box" : [ 58.333, 709.707, 265.667, 723.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "TAKA HARDWARE & ENGINEERING (S) PTE"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 79,
+    "page number" : 1,
+    "bounding box" : [ 58.0, 699.373, 78.667, 710.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "LTD"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 82,
+    "page number" : 1,
+    "bounding box" : [ 57.667, 675.707, 154.0, 699.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "46 TANNERY LANE SINGAPORE 347793"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 84,
+    "page number" : 1,
+    "bounding box" : [ 58.0, 664.707, 191.333, 675.373 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Tel: 68420782 Fax: 68424282"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 76,
+    "page number" : 1,
+    "bounding box" : [ 517.0, 726.707, 560.333, 738.707 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Page 1 of 1"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 75,
+    "page number" : 1,
+    "bounding box" : [ 326.333, 723.04, 365.0, 735.373 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Ship To:"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 78,
+    "page number" : 1,
+    "bounding box" : [ 325.667, 709.707, 533.667, 723.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "TAKA HARDWARE & ENGINEERING (S) PTE"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 81,
+    "page number" : 1,
+    "bounding box" : [ 326.0, 699.373, 346.667, 710.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "LTD"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 83,
+    "page number" : 1,
+    "bounding box" : [ 325.667, 675.707, 422.333, 698.707 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "46 TANNERY LANE SINGAPORE 347793"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 85,
+    "page number" : 1,
+    "bounding box" : [ 325.667, 664.373, 460.333, 676.373 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Tel: 68420782 Fax: 68424282"
+  }, {
+    "type" : "table",
+    "pdfua_tag" : "Table",
+    "id" : 86,
+    "level" : "1",
+    "page number" : 1,
+    "bounding box" : [ 54.658, 606.431, 561.873, 639.724 ],
+    "number of rows" : 2,
+    "number of columns" : 6,
+    "rows" : [ {
+      "type" : "table row",
+      "row number" : 1,
+      "cells" : [ {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 54.658, 623.077, 139.194, 639.724 ],
+        "row number" : 1,
+        "column number" : 1,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 35,
+          "page number" : 1,
+          "bounding box" : [ 54.658, 623.077, 139.194, 639.724 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "Sales"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 139.194, 623.077, 223.73, 639.724 ],
+        "row number" : 1,
+        "column number" : 2,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 36,
+          "page number" : 1,
+          "bounding box" : [ 139.194, 623.077, 223.73, 639.724 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "Customer Reference"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 223.73, 623.077, 308.265, 639.724 ],
+        "row number" : 1,
+        "column number" : 3,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 37,
+          "page number" : 1,
+          "bounding box" : [ 223.73, 623.077, 308.265, 639.724 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "Sales Note"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 308.265, 623.077, 392.801, 639.724 ],
+        "row number" : 1,
+        "column number" : 4,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 38,
+          "page number" : 1,
+          "bounding box" : [ 308.265, 623.077, 392.801, 639.724 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "CustID"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 392.801, 623.077, 477.337, 639.724 ],
+        "row number" : 1,
+        "column number" : 5,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 39,
+          "page number" : 1,
+          "bounding box" : [ 392.801, 623.077, 477.337, 639.724 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "SalesTerm"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 477.337, 623.077, 561.873, 639.724 ],
+        "row number" : 1,
+        "column number" : 6,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 40,
+          "page number" : 1,
+          "bounding box" : [ 477.337, 623.077, 561.873, 639.724 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "Date"
+        } ]
+      } ]
+    }, {
+      "type" : "table row",
+      "row number" : 2,
+      "cells" : [ {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 54.658, 606.431, 139.194, 623.077 ],
+        "row number" : 2,
+        "column number" : 1,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 139.194, 606.431, 223.73, 623.077 ],
+        "row number" : 2,
+        "column number" : 2,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 41,
+          "page number" : 1,
+          "bounding box" : [ 139.194, 606.431, 223.73, 623.077 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "PO-TAKA-653753"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 223.73, 606.431, 308.265, 623.077 ],
+        "row number" : 2,
+        "column number" : 3,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 308.265, 606.431, 392.801, 623.077 ],
+        "row number" : 2,
+        "column number" : 4,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 42,
+          "page number" : 1,
+          "bounding box" : [ 308.265, 606.431, 392.801, 623.077 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "TAK14677"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 392.801, 606.431, 477.337, 623.077 ],
+        "row number" : 2,
+        "column number" : 5,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 43,
+          "page number" : 1,
+          "bounding box" : [ 392.801, 606.431, 477.337, 623.077 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "COD"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 477.337, 606.431, 561.873, 623.077 ],
+        "row number" : 2,
+        "column number" : 6,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 44,
+          "page number" : 1,
+          "bounding box" : [ 477.337, 606.431, 561.873, 623.077 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "2/3/2023"
+        } ]
+      } ]
+    } ]
+  }, {
+    "type" : "table",
+    "pdfua_tag" : "Table",
+    "id" : 88,
+    "level" : "2",
+    "page number" : 1,
+    "bounding box" : [ 53.71, 547.195, 564.265, 594.053 ],
+    "number of rows" : 2,
+    "number of columns" : 7,
+    "rows" : [ {
+      "type" : "table row",
+      "row number" : 1,
+      "cells" : [ {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 53.71, 570.624, 126.646, 594.053 ],
+        "row number" : 1,
+        "column number" : 1,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 46,
+          "page number" : 1,
+          "bounding box" : [ 53.71, 570.624, 126.646, 594.053 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "StkID"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 126.646, 570.624, 199.583, 594.053 ],
+        "row number" : 1,
+        "column number" : 2,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 47,
+          "page number" : 1,
+          "bounding box" : [ 126.646, 570.624, 199.583, 594.053 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "Description"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 199.583, 570.624, 272.519, 594.053 ],
+        "row number" : 1,
+        "column number" : 3,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 48,
+          "page number" : 1,
+          "bounding box" : [ 199.583, 570.624, 272.519, 594.053 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "LotNo"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 272.519, 570.624, 345.456, 594.053 ],
+        "row number" : 1,
+        "column number" : 4,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 49,
+          "page number" : 1,
+          "bounding box" : [ 272.519, 570.624, 345.456, 594.053 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "Unit"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 345.456, 570.624, 418.392, 594.053 ],
+        "row number" : 1,
+        "column number" : 5,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 50,
+          "page number" : 1,
+          "bounding box" : [ 345.456, 570.624, 418.392, 594.053 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "Qty"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 418.392, 570.624, 491.329, 594.053 ],
+        "row number" : 1,
+        "column number" : 6,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 51,
+          "page number" : 1,
+          "bounding box" : [ 418.392, 570.624, 491.329, 594.053 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "Price"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 491.329, 570.624, 564.265, 594.053 ],
+        "row number" : 1,
+        "column number" : 7,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 52,
+          "page number" : 1,
+          "bounding box" : [ 491.329, 570.624, 564.265, 594.053 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "Total"
+        } ]
+      } ]
+    }, {
+      "type" : "table row",
+      "row number" : 2,
+      "cells" : [ {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 53.71, 547.195, 126.646, 570.624 ],
+        "row number" : 2,
+        "column number" : 1,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 53,
+          "page number" : 1,
+          "bounding box" : [ 53.71, 547.195, 126.646, 570.624 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "FI-2C-P"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 126.646, 547.195, 199.583, 570.624 ],
+        "row number" : 2,
+        "column number" : 2,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 54,
+          "page number" : 1,
+          "bounding box" : [ 126.646, 547.195, 199.583, 570.624 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "FIA BOX PLASTIC WITH CONTENT €"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 199.583, 547.195, 272.519, 570.624 ],
+        "row number" : 2,
+        "column number" : 3,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 55,
+          "page number" : 1,
+          "bounding box" : [ 199.583, 547.195, 272.519, 570.624 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "Mo567 26/4/2025"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 272.519, 547.195, 345.456, 570.624 ],
+        "row number" : 2,
+        "column number" : 4,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 56,
+          "page number" : 1,
+          "bounding box" : [ 272.519, 547.195, 345.456, 570.624 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "SET"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 345.456, 547.195, 418.392, 570.624 ],
+        "row number" : 2,
+        "column number" : 5,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 57,
+          "page number" : 1,
+          "bounding box" : [ 345.456, 547.195, 418.392, 570.624 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "5.00"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 418.392, 547.195, 491.329, 570.624 ],
+        "row number" : 2,
+        "column number" : 6,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 58,
+          "page number" : 1,
+          "bounding box" : [ 418.392, 547.195, 491.329, 570.624 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "94.81"
+        } ]
+      }, {
+        "type" : "table cell",
+        "pdfua_tag" : "TD",
+        "page number" : 1,
+        "bounding box" : [ 491.329, 547.195, 564.265, 570.624 ],
+        "row number" : 2,
+        "column number" : 7,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "pdfua_tag" : "P",
+          "id" : 59,
+          "page number" : 1,
+          "bounding box" : [ 491.329, 547.195, 564.265, 570.624 ],
+          "font" : null,
+          "font size" : 12.0,
+          "content" : "474.05"
+        } ]
+      } ]
+    } ]
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 89,
+    "page number" : 1,
+    "bounding box" : [ 402.0, 387.04, 518.0, 431.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "PAID"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 91,
+    "page number" : 1,
+    "bounding box" : [ 466.667, 207.373, 519.333, 226.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "0/03 /23"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 92,
+    "page number" : 1,
+    "bounding box" : [ 56.667, 158.04, 98.0, 168.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Remark:"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 100,
+    "page number" : 1,
+    "bounding box" : [ 233.333, 81.373, 393.0, 120.373 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "To comply with the Poison Regulation, linvoiceldelivery note with poison items must be signed by a Poison Licence Holder and return to us within 24hours ."
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 102,
+    "page number" : 1,
+    "bounding box" : [ 55.0, 40.04, 236.333, 66.707 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Signature and Chop of Customer Received the above goods in good condition."
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 103,
+    "page number" : 1,
+    "bounding box" : [ 255.333, 31.707, 382.333, 69.707 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Payment via bank transfer DBS Account No: 0000000000000000 Paynow UEN No: 198305364N"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 93,
+    "page number" : 1,
+    "bounding box" : [ 410.0, 158.707, 454.667, 169.373 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Sub Total"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 96,
+    "page number" : 1,
+    "bounding box" : [ 410.0, 133.373, 478.0, 144.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Add G.S.T 8 %"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 98,
+    "page number" : 1,
+    "bounding box" : [ 410.0, 118.707, 432.0, 128.707 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "SGD"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 101,
+    "page number" : 1,
+    "bounding box" : [ 505.333, 100.04, 513.333, 109.373 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "E"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 94,
+    "page number" : 1,
+    "bounding box" : [ 529.333, 158.707, 562.0, 169.373 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "474.05"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 97,
+    "page number" : 1,
+    "bounding box" : [ 534.667, 133.373, 562.0, 144.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "37.92"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 99,
+    "page number" : 1,
+    "bounding box" : [ 529.333, 117.373, 562.0, 128.04 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "511.97"
+  }, {
+    "type" : "paragraph",
+    "pdfua_tag" : "P",
+    "id" : 104,
+    "page number" : 1,
+    "bounding box" : [ 462.667, 33.373, 562.667, 60.707 ],
+    "font" : null,
+    "font size" : 12.0,
+    "content" : "Computer generated No signature required"
+  } ]
+}
